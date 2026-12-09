@@ -1,20 +1,20 @@
 {
-  "name": "datalayer_reactor",
-  "package": "datalayer_reactor",
-  "version": "1.0.0",
-  "title": "مكتبة datalayer_reactor — مكتبة reactor للغة APL للغة APL",
-  "description": "مكتبة reactor للغة APL. كلمات عربية للغة APL تلف حزمة reactor.",
-  "entry": "datalayer_reactor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datalayer_reactor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datalayer_reactor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datalayer_reactor"
+ "name": "datalayer_reactor",
+ "package": "datalayer_reactor",
+ "version": "1.0.0",
+ "title": "مكتبة datalayer_reactor للغة APL",
+ "description": "مكتبة reactor للغة APL. كلمات عربية للغة APL تلف حزمة reactor.",
+ "entry": "datalayer_reactor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datalayer_reactor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datalayer_reactor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datalayer_reactor"
 }
